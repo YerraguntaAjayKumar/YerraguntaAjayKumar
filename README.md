@@ -156,18 +156,17 @@ Spring Boot • FastAPI • REST APIs • Automated Testing • CI/CD • n8n
 A curated collection of my own public GitHub repositories, automatically selected by starring them.
 
 <!-- STARS:START -->
-**Selected Projects: 8**
+**Selected Projects: 7**
 
 | Repository | Description | Language | ⭐ Stars |
 |---|---|---|---:|
-| [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | — | Python | 1 |
+| [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | AI-powered study productivity assistant built with Python, Streamlit, Gemini 2.5 Flash and computer vision, featuring real-time focus tracking, distraction detection, intelligent voice guidance and personalized analytics. | Python | 1 |
 | [oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 1 |
-| [HomePage](https://github.com/YerraguntaAjayKumar/HomePage) | — | HTML | 1 |
-| [Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | — | HTML | 1 |
-| [GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | — | Python | 1 |
+| [Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | Personal portfolio showcasing my technical skills, software engineering projects, education, experience and achievements. | HTML | 1 |
+| [GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | Generative AI-powered code refinement assistant built with Python, LLM API integration and Streamlit for intelligent code analysis, optimization, debugging assistance and developer productivity. | Python | 1 |
 | [MINIOS](https://github.com/YerraguntaAjayKumar/MINIOS) | Mini Os the sheduler  that processes based on FCFS, Priority, SJF, RoundRobin   | C | 1 |
-| [DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | — | Python | 1 |
-| [EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | — | Java | 1 |
+| [DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | An interactive operating system deadlock simulator built with Python, Streamlit and C++, featuring Banker's Algorithm, safe sequence generation, Resource Allocation Graph analysis and DFS-based cycle detection. | Python | 1 |
+| [EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | java java-swing jdbc oracle-database sql dbms desktop-application entrepreneurship investment-platform dao-pattern three-tier-architecture crud role-based-access-control object-oriented-programming academic-project | Java | 1 |
 <!-- STARS:END -->
 
 ---
@@ -181,7 +180,7 @@ A curated collection of my own public GitHub repositories, automatically selecte
 |---|---:|
 | 📂 Public Repositories | 16 |
 | 💻 Original Repositories | 11 |
-| ⭐ Stars Earned | 8 |
+| ⭐ Stars Earned | 7 |
 | 🍴 Forks Received | 0 |
 | 👥 Followers | 5 |
 | 👤 Following | 5 |
@@ -192,13 +191,13 @@ _Stars and forks are counted from owned, public, non-fork repositories._
 
 | Language | Distribution | Percentage |
 |---|---|---:|
-| Python | `███████████████░░░░░` | 73.07% |
-| Java | `██░░░░░░░░░░░░░░░░░░` | 12.47% |
-| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.43% |
-| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.20% |
-| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.90% |
-| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.76% |
-| C | `░░░░░░░░░░░░░░░░░░░░` | 1.02% |
+| Python | `███████████████░░░░░` | 73.28% |
+| Java | `██░░░░░░░░░░░░░░░░░░` | 12.38% |
+| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.38% |
+| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.18% |
+| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.89% |
+| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.75% |
+| C | `░░░░░░░░░░░░░░░░░░░░` | 1.01% |
 | Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.14% |
 
 _Language percentages are calculated from code bytes in my public, non-fork repositories. They do not represent proficiency levels._
