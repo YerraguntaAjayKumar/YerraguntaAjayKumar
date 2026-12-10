@@ -49,7 +49,22 @@ Open-source collaboration and contributions.
 Repositories I bookmark for learning, development and open-source exploration.
 
 <!-- STARS:START -->
-[Browse all starred repositories](https://github.com/YerraguntaAjayKumar?tab=stars)
+| Repository | Description | Language | Stars |
+| --- | --- | --- | ---: |
+| [YerraguntaAjayKumar/TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | — | Python | 1 |
+| [YerraguntaAjayKumar/oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 1 |
+| [haxymad/StealthFrida](https://github.com/haxymad/StealthFrida) | A Undetected Version of Frida  | Shell | 57 |
+| [YerraguntaAjayKumar/QuizUp](https://github.com/YerraguntaAjayKumar/QuizUp) | — | HTML | 1 |
+| [YerraguntaAjayKumar/HomePage](https://github.com/YerraguntaAjayKumar/HomePage) | — | HTML | 1 |
+| [YerraguntaAjayKumar/Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | — | HTML | 1 |
+| [YerraguntaAjayKumar/GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | — | Python | 1 |
+| [Raghava99-art/Devopsjava](https://github.com/Raghava99-art/Devopsjava) | — | HTML | 1 |
+| [YerraguntaAjayKumar/MINIOS](https://github.com/YerraguntaAjayKumar/MINIOS) | Mini Os the sheduler  that processes based on FCFS, Priority, SJF, RoundRobin   | C | 1 |
+| [YerraguntaAjayKumar/DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | — | Python | 1 |
+| [YerraguntaAjayKumar/EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | — | Java | 1 |
+| [Haswith/Haswith](https://github.com/Haswith/Haswith) | Config files for my GitHub profile. | — | 1 |
+
+[View all starred repositories](https://github.com/YerraguntaAjayKumar?tab=stars)
 <!-- STARS:END -->
 
 ## GitHub analytics
