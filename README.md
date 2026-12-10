@@ -156,7 +156,18 @@ Spring Boot • FastAPI • REST APIs • Automated Testing • CI/CD • n8n
 A curated collection of my own public GitHub repositories, automatically selected by starring them.
 
 <!-- STARS:START -->
-Starred personal projects will appear after the first successful workflow run.
+**Selected Projects: 8**
+
+| Repository | Description | Language | ⭐ Stars |
+|---|---|---|---:|
+| [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | — | Python | 1 |
+| [oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 1 |
+| [HomePage](https://github.com/YerraguntaAjayKumar/HomePage) | — | HTML | 1 |
+| [Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | — | HTML | 1 |
+| [GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | — | Python | 1 |
+| [MINIOS](https://github.com/YerraguntaAjayKumar/MINIOS) | Mini Os the sheduler  that processes based on FCFS, Priority, SJF, RoundRobin   | C | 1 |
+| [DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | — | Python | 1 |
+| [EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | — | Java | 1 |
 <!-- STARS:END -->
 
 ---
@@ -164,7 +175,33 @@ Starred personal projects will appear after the first successful workflow run.
 ## 📊 GitHub Analytics
 
 <!-- ANALYTICS:START -->
-GitHub statistics and programming language distribution will appear after the first successful workflow run.
+### 📌 Profile Statistics
+
+| Metric | Count |
+|---|---:|
+| 📂 Public Repositories | 16 |
+| 💻 Original Repositories | 11 |
+| ⭐ Stars Earned | 8 |
+| 🍴 Forks Received | 0 |
+| 👥 Followers | 5 |
+| 👤 Following | 5 |
+
+_Stars and forks are counted from owned, public, non-fork repositories._
+
+### 💻 Most-Used Repository Languages
+
+| Language | Distribution | Percentage |
+|---|---|---:|
+| Python | `███████████████░░░░░` | 73.07% |
+| Java | `██░░░░░░░░░░░░░░░░░░` | 12.47% |
+| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.43% |
+| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.20% |
+| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.90% |
+| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.76% |
+| C | `░░░░░░░░░░░░░░░░░░░░` | 1.02% |
+| Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.14% |
+
+_Language percentages are calculated from code bytes in my public, non-fork repositories. They do not represent proficiency levels._
 <!-- ANALYTICS:END -->
 
 ### 🔥 Contribution Streak
