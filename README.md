@@ -1,195 +1,89 @@
 <h1 align="center">Ajay Kumar Yerragunta</h1>
-<h3 align="center">
-Software Engineer | Full Stack Developer (MERN) | JavaScript (Advanced) | AI & System Design Enthusiast
-</h3>
+<h3 align="center">Software Engineering · Full-Stack Development · AI & Automation</h3>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YerraguntaAjayKumar&label=Profile%20Views&color=0e75b6&style=flat" />
+<a href="https://yerraguntaajaykumar.github.io/Myportfolio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+<a href="https://linkedin.com/in/ajaykumaryerragunta"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/I_ajay/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="mailto:yerraguntaajay6543@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=YerraguntaAjayKumar&color=0e75b6" alt="Profile views" /></p>
 
----
-# ⚡ About Me
+## About me
 
-🎓 Information Technology Student — Vasavi College of Engineering  
-💡 Diploma in Computer Science Engineering (CGPA: 9.68)  
-🚀 Full Stack Developer focused on scalable web applications  
-🧠 Strong interest in JavaScript, AI systems, Operating Systems, and Databases  
-🎯 Goal: Build impactful real-world software products
+Information Technology undergraduate at Vasavi College of Engineering (Class of 2028), interested in building practical software products that combine full-stack development, AI integration and automation.
 
----
+- Diploma in Computer Science Engineering — CGPA: **9.68/10**
+- NPTEL Programming in Java — **Elite + Gold (91%)**
+- Open-source contributor — GSSoC 2026
+- Interested in software engineering internships, AI systems and system design.
 
-# 🧠 Technical Skills
+## Technical toolkit
 
-## Programming Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,java,c,cpp" />
-</p>
+| Area | Technologies |
+| --- | --- |
+| Programming | C, C++, Java, Python, JavaScript |
+| Web development | HTML, CSS, Bootstrap, React, Node.js, Express |
+| Databases | MySQL, Oracle SQL, MongoDB |
+| Development tools | Git, GitHub, Linux, VS Code, GitHub Copilot, Cursor |
+| AI & automation | Gemini API, Zapier, AI-assisted development |
+| Core CS | DSA, OOP, DBMS, OS, Computer Networks, Software Engineering |
+| Currently learning | Spring Boot, REST APIs, Postman, Pytest, JUnit, Jest, GitHub Actions, n8n |
 
-JavaScript • Python • Java • C • C++
+<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css,react,nodejs,express,mongodb,mysql,git,github,linux,vscode&perline=8" alt="Technical toolkit" /></p>
 
----
+## Experience
 
-## Full Stack Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,html,css,bootstrap" />
-</p>
+**Student Trainee — Pixel Quest Technologies Pvt. Ltd.**  
+Nov 2024 – May 2025 · Python, OOP, mini projects and debugging.
 
-React.js • Node.js • Express.js • MongoDB • HTML5 • CSS3 • Bootstrap
+**Marketing Member — SWAYAM E-Cell, Vasavi College of Engineering**  
+Oct 2025 – Present · Event outreach and team collaboration.
 
----
+**Open Source Contributor — GirlScript Summer of Code 2026**  
+Open-source collaboration and contributions.
 
-## Tools & Platforms
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
-</p>
+## Featured projects
 
-Git • GitHub • Linux • VS Code
+| Project | Overview |
+| --- | --- |
+| [Oilspill Sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | SAR-based oil spill detection and geospatial analysis |
+| CodeRefine | AI-assisted code analysis, debugging and optimization |
+| [Deadlock Simulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | Banker's algorithm, resource allocation graphs and deadlock detection |
+| FocusLens AI | AI-assisted study monitoring |
+| [Entrepreneur Hub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | Java-based startup collaboration platform |
+| [Mini OS](https://github.com/YerraguntaAjayKumar/MINIOS) | CPU scheduling simulation in C |
+| LabXpert | AI-enabled smart laboratory platform |
 
----
+## My repositories
 
-# 💼 Experience
+<!-- REPOS:START -->
+[Browse all public repositories](https://github.com/YerraguntaAjayKumar?tab=repositories)
+<!-- REPOS:END -->
 
-## 🧑‍💻 Pixel Quest Technologies Pvt. Ltd
-Student Trainee  
-- Python fundamentals & programming basics  
-- Mini project development  
-- Debugging and problem-solving skills  
+## Starred repositories
 
----
+Repositories I bookmark for learning, development and open-source exploration.
 
-## 📢 Swayam ED-Cell — Vasavi College of Engineering
-Technical & Marketing Member  
-- Event coordination and outreach  
-- Team collaboration  
-- Communication and leadership experience  
+<!-- STARS:START -->
+[Browse all starred repositories](https://github.com/YerraguntaAjayKumar?tab=stars)
+<!-- STARS:END -->
 
----
+## GitHub activity
 
-# 📂 Projects
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=YerraguntaAjayKumar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" /></p>
+<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YerraguntaAjayKumar&layout=compact&theme=tokyonight&hide_border=true" alt="Repository languages" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=YerraguntaAjayKumar&theme=tokyonight&hide_border=true" alt="Contribution streak" /></p>
 
----
+## Certifications & achievements
 
-## 🔒 Deadlock Simulator — Operating Systems Project
-<p align="center">
-  <img src="https://img.shields.io/badge/OS-Deadlock%20Simulator-red?style=for-the-badge" />
-</p>
+- NPTEL — Programming in Java, Elite + Gold (91%)
+- Linux Foundation — Linux Essentials
+- IBM — Generative AI
+- Cisco — Networking & Cybersecurity
+- Oracle — Database Systems
 
-- Banker’s Algorithm implementation  
-- Resource Allocation Graph (RAG)  
-- Cycle detection using DFS  
-- Deadlock recovery system  
+## Current focus
 
-**Tech Stack:** C++ • Python • Streamlit • OS Concepts
+Full-stack engineering · Automated testing · LLM integration · API development · CI/CD · Workflow automation · System design
 
----
-
-## 🤖 CodeRefine — AI Code Intelligence Platform
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-CodeRefine-blue?style=for-the-badge" />
-</p>
-
-- AI-powered code debugging and optimization  
-- Multi-language support  
-- Authentication system  
-- Real-time code analysis  
-
-**Tech Stack:** React.js • Node.js • Express.js • MongoDB • AI APIs
-
----
-
-## 💡 Entrepreneur Hub — Startup Ecosystem Platform
-<p align="center">
-  <img src="https://img.shields.io/badge/Startup-Hub-green?style=for-the-badge" />
-</p>
-
-- Startup idea management system  
-- Mentorship and collaboration platform  
-- Innovation workflow system  
-
-**Tech Stack:** Java • Swing • MySQL
-
----
-
-## 🖥️ Mini OS — CPU Scheduling Simulator
-<p align="center">
-  <img src="https://img.shields.io/badge/OS-Mini%20OS-black?style=for-the-badge" />
-</p>
-
-- FCFS, SJF, Priority, Round Robin algorithms  
-- Gantt chart visualization  
-- Process scheduling simulation  
-
-**Tech Stack:** C • Data Structures • Operating Systems
-
----
-
-## 🧪 LabXpert — AI Smart Lab System
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-LabXpert-purple?style=for-the-badge" />
-</p>
-
-- AI-based learning assistant  
-- Automated attendance system  
-- Online lab exams with timer  
-- Gamified quizzes and ranking system  
-
-**Tech Stack:** Python • Django • JavaScript • Bootstrap • MySQL • AI
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YerraguntaAjayKumar&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YerraguntaAjayKumar&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YerraguntaAjayKumar&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 📜 Certifications
-
-- Linux Foundation — Linux Essentials  
-- IBM — Generative AI  
-- Cisco — Networking & Cybersecurity  
-- NPTEL — Java Programming  
-- Oracle — Database Systems  
-
----
-
-# 🏆 Achievements
-
-- 🥇 NPTEL Elite + Gold Medal in Programming in Java (91%)
-- 🎓 Diploma in CSE – CGPA: 9.68
-- 🚀 Built multiple full-stack, AI, and system-level projects
-- 🧠 Strong foundation in DSA, DBMS, Operating Systems
-- 💡 Active learner in Full Stack Development & AI Systems
----
-
-# 📈 Current Focus
-
-- Advanced JavaScript (ES6+, Async, APIs)  
-- MERN Stack Architecture  
-- System Design Fundamentals  
-- AI Integration in Web Applications  
-- Open Source Contributions  
-
----
-
-# 📬 Connect With Me
-
-- 📧 Email: yerraguntaajay6543@gmail.com  
-- 💼 LinkedIn: https://linkedin.com/in/ajaykumaryerragunta  
-- 💻 GitHub: https://github.com/YerraguntaAjayKumar  
-- 🧠 LeetCode: https://leetcode.com/u/I_ajay  
-
----
-
-<h3 align="center">
-⚡ Build • Learn • Optimize • Scale ⚡
-</h3>
+<p align="center"><b>Build · Learn · Test · Improve</b></p>
