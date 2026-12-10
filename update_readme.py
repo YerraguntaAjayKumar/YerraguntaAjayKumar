@@ -39,13 +39,10 @@ def replace_section(text, key, content):
     return text
 
 def main():
-    repos = fetch(f'/users/{USER}/repos?type=owner&sort=updated&per_page=100')
-    repos = [r for r in repos if r['name'].lower() != USER.lower() and not r['fork']]
     stars = fetch(f'/users/{USER}/starred?sort=created&direction=desc&per_page=100', starred=True)
     stars = [item.get('repo', item) for item in stars]
     path = Path('README.md')
     text = path.read_text(encoding='utf-8')
-    text = replace_section(text, 'REPOS', table(repos[:15]) + f'\n\n[View all repositories](https://github.com/{USER}?tab=repositories)')
     text = replace_section(text, 'STARS', table(stars[:15], True) + f'\n\n[View all starred repositories](https://github.com/{USER}?tab=stars)')
     path.write_text(text, encoding='utf-8')
 
