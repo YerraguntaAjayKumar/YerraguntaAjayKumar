@@ -4,13 +4,18 @@ import os
 import re
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 USER = "YerraguntaAjayKumar"
 BASE = "https://api.github.com"
 
 
-# GitHub API request
+# ==========================================
+# GitHub API Request
+# ==========================================
+
 def request_api(url, starred=False):
+
     headers = {
         "Accept": (
             "application/vnd.github.star+json"
@@ -18,34 +23,52 @@ def request_api(url, starred=False):
             else "application/vnd.github+json"
         ),
         "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "profile-readme-updater"
+        "User-Agent": "github-profile-updater"
     }
 
-    token = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN")
+    token = (
+        os.getenv("GH_TOKEN")
+        or os.getenv("GITHUB_TOKEN")
+    )
 
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
     request = Request(url, headers=headers)
 
-    with urlopen(request, timeout=30) as response:
-        data = json.load(response)
-        link = response.headers.get("Link", "")
+    try:
+        with urlopen(request, timeout=30) as response:
 
-    return data, link
+            data = json.load(response)
+            link = response.headers.get("Link", "")
+
+            return data, link
+
+    except HTTPError as error:
+
+        print(f"GitHub API error: {error.code}")
+        print(f"Request URL: {url}")
+        raise
 
 
-# Fetch paginated GitHub data
+# ==========================================
+# Fetch All Paginated Results
+# ==========================================
+
 def fetch(path, starred=False):
+
     url = BASE + path
     items = []
 
     while url:
+
         data, link = request_api(url, starred)
+
         items.extend(data)
 
         match = re.search(
-            r'<([^>]+)>; rel="next"', link
+            r'<([^>]+)>; rel="next"',
+            link
         )
 
         url = match.group(1) if match else None
@@ -53,14 +76,23 @@ def fetch(path, starred=False):
     return items
 
 
-# Fetch a single GitHub API object
+# ==========================================
+# Fetch Single GitHub Object
+# ==========================================
+
 def get_object(path):
+
     data, _ = request_api(BASE + path)
+
     return data
 
 
-# Escape Markdown table characters
+# ==========================================
+# Clean Markdown Table Content
+# ==========================================
+
 def clean(value):
+
     return (
         str(value or "—")
         .replace("&", "&amp;")
@@ -75,64 +107,106 @@ def clean(value):
     )
 
 
-# Generate starred repositories table
+# ==========================================
+# ONLY MY STARRED REPOSITORIES
+# ==========================================
+
 def starred_repositories():
+
     stars = fetch(
         f"/users/{USER}/starred"
         "?sort=created&direction=desc&per_page=100",
         starred=True
     )
 
-    repos = [
-        item.get("repo", item)
-        for item in stars
-    ]
+    repos = []
+
+    for item in stars:
+
+        repo = item.get("repo", item)
+
+        owner = repo["owner"]["login"]
+
+        # Include only repositories owned by me
+        # and personally starred by me.
+
+        if (
+            owner.lower() == USER.lower()
+            and not repo.get("private", False)
+        ):
+            repos.append(repo)
+
+    print(f"All starred repositories: {len(stars)}")
+    print(f"My starred repositories: {len(repos)}")
+
+    if not repos:
+
+        return (
+            "No personal starred projects yet.\n\n"
+            "Star one of your own public repositories "
+            "to display it here automatically."
+        )
 
     lines = [
-        f"**Total starred repositories: {len(repos)}**",
+        f"**Selected Projects: {len(repos)}**",
         "",
         "| Repository | Description | Language | ⭐ Stars |",
         "|---|---|---|---:|"
     ]
 
-    for repo in repos[:15]:
-        name = clean(repo["full_name"])
+    # Display ALL personally starred repositories.
+    # No maximum repository limit.
+
+    for repo in repos:
+
+        name = clean(repo["name"])
+
         url = repo["html_url"]
-        description = clean(repo.get("description"))
-        language = clean(repo.get("language"))
-        count = repo["stargazers_count"]
+
+        description = clean(
+            repo.get("description")
+        )
+
+        language = clean(
+            repo.get("language")
+        )
+
+        star_count = repo["stargazers_count"]
 
         lines.append(
             f"| [{name}]({url}) | "
-            f"{description} | {language} | {count:,} |"
+            f"{description} | "
+            f"{language} | "
+            f"{star_count:,} |"
         )
-
-    if not repos:
-        lines = ["No starred repositories yet."]
-
-    lines.extend([
-        "",
-        f"[View all starred repositories]"
-        f"(https://github.com/{USER}?tab=stars)"
-    ])
-
-    print(f"Fetched {len(repos)} starred repositories.")
 
     return "\n".join(lines)
 
 
-# Generate GitHub statistics and language distribution
+# ==========================================
+# GitHub Statistics
+# ==========================================
+
 def github_analytics():
-    user = get_object(f"/users/{USER}")
+
+    user = get_object(
+        f"/users/{USER}"
+    )
 
     all_repos = fetch(
         f"/users/{USER}/repos"
         "?type=owner&per_page=100"
     )
 
+    # Public, owned, non-fork repositories
+
     repos = [
-        repo for repo in all_repos
+        repo
+        for repo in all_repos
         if not repo["fork"]
+        and not repo.get("private", False)
+        and repo["owner"]["login"].lower()
+        == USER.lower()
     ]
 
     total_stars = sum(
@@ -150,11 +224,15 @@ def github_analytics():
         "",
         "| Metric | Count |",
         "|---|---:|",
-        f"| Public Repositories | {user['public_repos']} |",
-        f"| Followers | {user['followers']} |",
-        f"| Following | {user['following']} |",
-        f"| Stars Earned (Non-forks) | {total_stars} |",
-        f"| Forks Received (Non-forks) | {total_forks} |",
+        f"| 📂 Public Repositories | {user['public_repos']} |",
+        f"| 💻 Original Repositories | {len(repos)} |",
+        f"| ⭐ Stars Earned | {total_stars} |",
+        f"| 🍴 Forks Received | {total_forks} |",
+        f"| 👥 Followers | {user['followers']} |",
+        f"| 👤 Following | {user['following']} |",
+        "",
+        "_Stars and forks are counted from owned, "
+        "public, non-fork repositories._",
         "",
         "### 💻 Most-Used Repository Languages",
         "",
@@ -162,16 +240,27 @@ def github_analytics():
         "|---|---|---:|"
     ]
 
+    # ======================================
+    # Calculate Language Distribution
+    # ======================================
+
     languages = {}
 
     for repo in repos:
+
+        full_name = repo["full_name"]
+
+        print(f"Analyzing languages: {full_name}")
+
         data = get_object(
-            f"/repos/{repo['full_name']}/languages"
+            f"/repos/{full_name}/languages"
         )
 
         for language, size in data.items():
+
             languages[language] = (
-                languages.get(language, 0) + size
+                languages.get(language, 0)
+                + size
             )
 
     total_bytes = sum(languages.values())
@@ -183,6 +272,7 @@ def github_analytics():
     )
 
     for language, size in sorted_languages:
+
         percentage = (
             size / total_bytes * 100
             if total_bytes
@@ -198,26 +288,35 @@ def github_analytics():
 
         lines.append(
             f"| {clean(language)} | "
-            f"`{bar}` | {percentage:.2f}% |"
+            f"`{bar}` | "
+            f"{percentage:.2f}% |"
         )
 
     if not total_bytes:
-        lines.append("| No language data | — | — |")
+
+        lines.append(
+            "| No language data | — | — |"
+        )
 
     lines.extend([
         "",
-        "_Language percentages are calculated from code bytes "
-        "in owned public, non-fork repositories._"
+        "_Language percentages are calculated from "
+        "code bytes in my public, non-fork repositories. "
+        "They do not represent proficiency levels._"
     ])
 
-    print(f"Analyzed {len(repos)} repositories.")
-    print(f"Detected {len(languages)} languages.")
+    print(f"Analyzed repositories: {len(repos)}")
+    print(f"Detected languages: {len(languages)}")
 
     return "\n".join(lines)
 
 
-# Replace content between README markers
+# ==========================================
+# Update README Sections
+# ==========================================
+
 def replace_section(text, key, content):
+
     pattern = (
         rf"(<!-- {key}:START -->)"
         rf".*?"
@@ -238,41 +337,61 @@ def replace_section(text, key, content):
     )
 
     if count != 1:
+
         raise ValueError(
-            f"Expected one {key} section, found {count}"
+            f"Expected one {key} section, "
+            f"found {count}"
         )
 
     return updated
 
 
-# Main function
+# ==========================================
+# Main Function
+# ==========================================
+
 def main():
+
     path = Path("README.md")
 
-    text = path.read_text(encoding="utf-8")
+    original = path.read_text(
+        encoding="utf-8"
+    )
+
+    print("Fetching my starred repositories...")
 
     stars = starred_repositories()
+
+    print("Fetching GitHub analytics...")
+
     analytics = github_analytics()
 
-    text = replace_section(
-        text,
+    updated = replace_section(
+        original,
         "STARS",
         stars
     )
 
-    text = replace_section(
-        text,
+    updated = replace_section(
+        updated,
         "ANALYTICS",
         analytics
     )
 
-    path.write_text(
-        text,
-        encoding="utf-8"
-    )
+    if updated != original:
 
-    print("README.md updated successfully!")
+        path.write_text(
+            updated,
+            encoding="utf-8"
+        )
+
+        print("README.md updated successfully!")
+
+    else:
+
+        print("No changes detected.")
 
 
 if __name__ == "__main__":
+
     main()
