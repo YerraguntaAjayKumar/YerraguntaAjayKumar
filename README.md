@@ -143,7 +143,24 @@ Spring Boot • REST APIs • Postman • Automated Testing • CI/CD • n8n
 Repositories I bookmark for learning, development and open-source exploration.
 
 <!-- STARS:START -->
-Starred repositories will appear after the first successful workflow run.
+**Total starred repositories: 12**
+
+| Repository | Description | Language | ⭐ Stars |
+|---|---|---|---:|
+| [YerraguntaAjayKumar/TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | — | Python | 1 |
+| [YerraguntaAjayKumar/oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 1 |
+| [haxymad/StealthFrida](https://github.com/haxymad/StealthFrida) | A Undetected Version of Frida  | Shell | 57 |
+| [YerraguntaAjayKumar/QuizUp](https://github.com/YerraguntaAjayKumar/QuizUp) | — | HTML | 1 |
+| [YerraguntaAjayKumar/HomePage](https://github.com/YerraguntaAjayKumar/HomePage) | — | HTML | 1 |
+| [YerraguntaAjayKumar/Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | — | HTML | 1 |
+| [YerraguntaAjayKumar/GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | — | Python | 1 |
+| [Raghava99-art/Devopsjava](https://github.com/Raghava99-art/Devopsjava) | — | HTML | 1 |
+| [YerraguntaAjayKumar/MINIOS](https://github.com/YerraguntaAjayKumar/MINIOS) | Mini Os the sheduler  that processes based on FCFS, Priority, SJF, RoundRobin   | C | 1 |
+| [YerraguntaAjayKumar/DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | — | Python | 1 |
+| [YerraguntaAjayKumar/EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | — | Java | 1 |
+| [Haswith/Haswith](https://github.com/Haswith/Haswith) | Config files for my GitHub profile. | — | 1 |
+
+[View all starred repositories](https://github.com/YerraguntaAjayKumar?tab=stars)
 <!-- STARS:END -->
 
 ---
@@ -151,7 +168,30 @@ Starred repositories will appear after the first successful workflow run.
 ## 📊 GitHub Analytics
 
 <!-- ANALYTICS:START -->
-GitHub statistics and language distribution will appear after the first successful workflow run.
+### 📌 Profile Statistics
+
+| Metric | Count |
+|---|---:|
+| Public Repositories | 16 |
+| Followers | 5 |
+| Following | 5 |
+| Stars Earned (Non-forks) | 9 |
+| Forks Received (Non-forks) | 0 |
+
+### 💻 Most-Used Repository Languages
+
+| Language | Distribution | Percentage |
+|---|---|---:|
+| Python | `███████████████░░░░░` | 73.07% |
+| Java | `██░░░░░░░░░░░░░░░░░░` | 12.47% |
+| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.43% |
+| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.20% |
+| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.90% |
+| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.76% |
+| C | `░░░░░░░░░░░░░░░░░░░░` | 1.02% |
+| Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.14% |
+
+_Language percentages are calculated from code bytes in owned public, non-fork repositories._
 <!-- ANALYTICS:END -->
 
 ### 🔥 Contribution Streak
