@@ -27,7 +27,7 @@ Information Technology undergraduate at Vasavi College of Engineering (Class of 
 | Development tools | Git, GitHub, Linux, VS Code, GitHub Copilot, Cursor |
 | AI & automation | Gemini API, Zapier, AI-assisted development |
 | Core CS | DSA, OOP, DBMS, OS, Computer Networks, Software Engineering |
-| Currently learning | Spring Boot, REST APIs, Postman, Pytest, JUnit, Jest, GitHub Actions, n8n |
+| Currently learning | Spring Boot, REST APIs, Postman, Pytest, JUnit, Jest, GitHub Actions |
 
 <p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css,react,nodejs,express,mongodb,mysql,git,github,linux,vscode&perline=8" alt="Technical toolkit" /></p>
 
