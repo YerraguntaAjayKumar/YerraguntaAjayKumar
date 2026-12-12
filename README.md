@@ -156,10 +156,12 @@ Spring Boot • FastAPI • REST APIs • Automated Testing • CI/CD • n8n
 A curated collection of my own public GitHub repositories, automatically selected by starring them.
 
 <!-- STARS:START -->
-**Selected Projects: 7**
+**Selected Projects: 9**
 
 | Repository | Description | Language | ⭐ Stars |
 |---|---|---|---:|
+| [ResolveAI](https://github.com/YerraguntaAjayKumar/ResolveAI) | — | Python | 1 |
+| [labxpert](https://github.com/YerraguntaAjayKumar/labxpert) | AI-powered laboratory management platform that automates student assessments, simplifies examination management, and tracks laboratory attendance to reduce lecturers' workload. | — | 1 |
 | [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | AI-powered study productivity assistant built with Python, Streamlit, Gemini 2.5 Flash and computer vision, featuring real-time focus tracking, distraction detection, intelligent voice guidance and personalized analytics. | Python | 1 |
 | [oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 1 |
 | [Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | Personal portfolio showcasing my technical skills, software engineering projects, education, experience and achievements. | HTML | 1 |
@@ -178,9 +180,9 @@ A curated collection of my own public GitHub repositories, automatically selecte
 
 | Metric | Count |
 |---|---:|
-| 📂 Public Repositories | 16 |
-| 💻 Original Repositories | 11 |
-| ⭐ Stars Earned | 7 |
+| 📂 Public Repositories | 18 |
+| 💻 Original Repositories | 12 |
+| ⭐ Stars Earned | 8 |
 | 🍴 Forks Received | 0 |
 | 👥 Followers | 5 |
 | 👤 Following | 5 |
@@ -191,10 +193,10 @@ _Stars and forks are counted from owned, public, non-fork repositories._
 
 | Language | Distribution | Percentage |
 |---|---|---:|
-| Python | `███████████████░░░░░` | 73.28% |
-| Java | `██░░░░░░░░░░░░░░░░░░` | 12.38% |
+| Python | `███████████████░░░░░` | 73.29% |
+| Java | `██░░░░░░░░░░░░░░░░░░` | 12.37% |
 | HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.38% |
-| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.18% |
+| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.17% |
 | JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.89% |
 | C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.75% |
 | C | `░░░░░░░░░░░░░░░░░░░░` | 1.01% |
