@@ -160,7 +160,7 @@ A curated collection of my own public GitHub repositories, automatically selecte
 
 | Repository | Description | Language | ⭐ Stars |
 |---|---|---|---:|
-| [ResolveAI](https://github.com/YerraguntaAjayKumar/ResolveAI) | — | Python | 1 |
+| [ResolveAI](https://github.com/YerraguntaAjayKumar/ResolveAI) | Enterprise RAG-powered knowledge assistant built with Gemini, FastAPI, Streamlit, ChromaDB, JWT authentication, microservices, Pytest, Docker and GitHub Actions. | Python | 1 |
 | [labxpert](https://github.com/YerraguntaAjayKumar/labxpert) | AI-powered laboratory management platform that automates student assessments, simplifies examination management, and tracks laboratory attendance to reduce lecturers' workload. | — | 1 |
 | [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | AI-powered study productivity assistant built with Python, Streamlit, Gemini 2.5 Flash and computer vision, featuring real-time focus tracking, distraction detection, intelligent voice guidance and personalized analytics. | Python | 1 |
 | [oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 1 |
@@ -193,14 +193,15 @@ _Stars and forks are counted from owned, public, non-fork repositories._
 
 | Language | Distribution | Percentage |
 |---|---|---:|
-| Python | `███████████████░░░░░` | 73.29% |
-| Java | `██░░░░░░░░░░░░░░░░░░` | 12.37% |
-| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.38% |
-| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.17% |
-| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.89% |
-| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.75% |
-| C | `░░░░░░░░░░░░░░░░░░░░` | 1.01% |
-| Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.14% |
+| Python | `███████████████░░░░░` | 74.62% |
+| Java | `██░░░░░░░░░░░░░░░░░░` | 11.68% |
+| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.02% |
+| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.00% |
+| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.78% |
+| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.65% |
+| C | `░░░░░░░░░░░░░░░░░░░░` | 0.96% |
+| Dockerfile | `░░░░░░░░░░░░░░░░░░░░` | 0.17% |
+| Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.13% |
 
 _Language percentages are calculated from code bytes in my public, non-fork repositories. They do not represent proficiency levels._
 <!-- ANALYTICS:END -->
