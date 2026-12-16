@@ -193,15 +193,16 @@ _Stars and forks are counted from owned, public, non-fork repositories._
 
 | Language | Distribution | Percentage |
 |---|---|---:|
-| Python | `███████████████░░░░░` | 74.62% |
-| Java | `██░░░░░░░░░░░░░░░░░░` | 11.68% |
-| HTML | `█░░░░░░░░░░░░░░░░░░░` | 6.02% |
-| CSS | `█░░░░░░░░░░░░░░░░░░░` | 3.00% |
-| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 1.78% |
-| C++ | `░░░░░░░░░░░░░░░░░░░░` | 1.65% |
-| C | `░░░░░░░░░░░░░░░░░░░░` | 0.96% |
-| Dockerfile | `░░░░░░░░░░░░░░░░░░░░` | 0.17% |
-| Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.13% |
+| Python | `███████████████░░░░░` | 74.84% |
+| TypeScript | `███░░░░░░░░░░░░░░░░░` | 13.28% |
+| Java | `█░░░░░░░░░░░░░░░░░░░` | 5.30% |
+| HTML | `█░░░░░░░░░░░░░░░░░░░` | 2.78% |
+| CSS | `░░░░░░░░░░░░░░░░░░░░` | 1.62% |
+| JavaScript | `░░░░░░░░░░░░░░░░░░░░` | 0.86% |
+| C++ | `░░░░░░░░░░░░░░░░░░░░` | 0.75% |
+| C | `░░░░░░░░░░░░░░░░░░░░` | 0.43% |
+| Dockerfile | `░░░░░░░░░░░░░░░░░░░░` | 0.08% |
+| Shell | `░░░░░░░░░░░░░░░░░░░░` | 0.06% |
 
 _Language percentages are calculated from code bytes in my public, non-fork repositories. They do not represent proficiency levels._
 <!-- ANALYTICS:END -->
