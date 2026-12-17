@@ -160,15 +160,15 @@ A curated collection of my own public GitHub repositories, automatically selecte
 
 | Repository | Description | Language | ⭐ Stars |
 |---|---|---|---:|
-| [ResolveAI](https://github.com/YerraguntaAjayKumar/ResolveAI) | Enterprise RAG-powered knowledge assistant built with Gemini, FastAPI, Streamlit, ChromaDB, JWT authentication, microservices, Pytest, Docker and GitHub Actions. | Python | 2 |
-| [labxpert](https://github.com/YerraguntaAjayKumar/labxpert) | AI-powered laboratory management platform that automates student assessments, simplifies examination management, and tracks laboratory attendance to reduce lecturers' workload. | — | 2 |
-| [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | AI-powered study productivity assistant built with Python, Streamlit, Gemini 2.5 Flash and computer vision, featuring real-time focus tracking, distraction detection, intelligent voice guidance and personalized analytics. | Python | 2 |
-| [oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 2 |
-| [Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | Personal portfolio showcasing my technical skills, software engineering projects, education, experience and achievements. | HTML | 2 |
-| [GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | Generative AI-powered code refinement assistant built with Python, LLM API integration and Streamlit for intelligent code analysis, optimization, debugging assistance and developer productivity. | Python | 2 |
-| [MINIOS](https://github.com/YerraguntaAjayKumar/MINIOS) | Mini Os the sheduler  that processes based on FCFS, Priority, SJF, RoundRobin   | C | 2 |
-| [DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | An interactive operating system deadlock simulator built with Python, Streamlit and C++, featuring Banker's Algorithm, safe sequence generation, Resource Allocation Graph analysis and DFS-based cycle detection. | Python | 2 |
-| [EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | java java-swing jdbc oracle-database sql dbms desktop-application entrepreneurship investment-platform dao-pattern three-tier-architecture crud role-based-access-control object-oriented-programming academic-project | Java | 2 |
+| [ResolveAI](https://github.com/YerraguntaAjayKumar/ResolveAI) | Enterprise RAG-powered knowledge assistant built with Gemini, FastAPI, Streamlit, ChromaDB, JWT authentication, microservices, Pytest, Docker and GitHub Actions. | Python | 3 |
+| [labxpert](https://github.com/YerraguntaAjayKumar/labxpert) | AI-powered laboratory management platform that automates student assessments, simplifies examination management, and tracks laboratory attendance to reduce lecturers' workload. | — | 3 |
+| [TelePhone_AScAIthon_2026](https://github.com/YerraguntaAjayKumar/TelePhone_AScAIthon_2026) | AI-powered study productivity assistant built with Python, Streamlit, Gemini 2.5 Flash and computer vision, featuring real-time focus tracking, distraction detection, intelligent voice guidance and personalized analytics. | Python | 4 |
+| [oilspill-sentinel](https://github.com/YerraguntaAjayKumar/oilspill-sentinel) | AI-powered oil spill detection, source tracking, vessel monitoring, and response assessment using Sentinel-1 SAR imagery. | Python | 3 |
+| [Myportfolio](https://github.com/YerraguntaAjayKumar/Myportfolio) | Personal portfolio showcasing my technical skills, software engineering projects, education, experience and achievements. | HTML | 4 |
+| [GenAI_CodeRefine](https://github.com/YerraguntaAjayKumar/GenAI_CodeRefine) | Generative AI-powered code refinement assistant built with Python, LLM API integration and Streamlit for intelligent code analysis, optimization, debugging assistance and developer productivity. | Python | 4 |
+| [MINIOS](https://github.com/YerraguntaAjayKumar/MINIOS) | Mini Os the sheduler  that processes based on FCFS, Priority, SJF, RoundRobin   | C | 4 |
+| [DeadlockSimulator](https://github.com/YerraguntaAjayKumar/DeadlockSimulator) | An interactive operating system deadlock simulator built with Python, Streamlit and C++, featuring Banker's Algorithm, safe sequence generation, Resource Allocation Graph analysis and DFS-based cycle detection. | Python | 4 |
+| [EntrePreneurHub](https://github.com/YerraguntaAjayKumar/EntrePreneurHub) | java java-swing jdbc oracle-database sql dbms desktop-application entrepreneurship investment-platform dao-pattern three-tier-architecture crud role-based-access-control object-oriented-programming academic-project | Java | 4 |
 <!-- STARS:END -->
 
 ---
@@ -182,9 +182,9 @@ A curated collection of my own public GitHub repositories, automatically selecte
 |---|---:|
 | 📂 Public Repositories | 18 |
 | 💻 Original Repositories | 12 |
-| ⭐ Stars Earned | 20 |
+| ⭐ Stars Earned | 38 |
 | 🍴 Forks Received | 0 |
-| 👥 Followers | 5 |
+| 👥 Followers | 7 |
 | 👤 Following | 5 |
 
 _Stars and forks are counted from owned, public, non-fork repositories._
